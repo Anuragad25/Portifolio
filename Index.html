@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anurag Aanand, SAP Basis and web development</title>
+<meta name="claude:search" content="Portfolio of Anurag Aanand, a BCA student working in SAP Basis and web development. Visitors can read SAP Basis work and skills, and write, preview and edit a message.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--ink:#14213d;--mute:#4c5a75;--line:#c5cfdf;--acc:#1f5fd1;--on:#fff;--go:#f2a900;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1729;--card:#17233b;--ink:#eaf0fb;--mute:#a9b7d0;--line:#31415f;--acc:#8ab4ff;--on:#0e1729}}
+:root[data-theme=dark]{--bg:#0e1729;--card:#17233b;--ink:#eaf0fb;--mute:#a9b7d0;--line:#31415f;--acc:#8ab4ff;--on:#0e1729}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,nav,footer{max-width:52rem;margin:auto;padding:0 1.25rem}
+nav{display:flex;gap:1.25rem;padding-block:1rem;flex-wrap:wrap}a{color:var(--acc)}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0 0 1rem}
+h1{font-size:clamp(2.8rem,11vw,5.5rem)}h2{font-size:2rem}h3{margin:0;font-size:1.15rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}header{padding:2rem 0 3rem;position:relative;isolation:isolate}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.45;pointer-events:none}
+h1 span{display:inline-block;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(.6em) rotate(8deg)}}
+.stage.on{animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 7px #f2a90033}}
+.grid>div{background:radial-gradient(14rem circle at var(--x,-20rem) var(--y,0),#1f5fd133,transparent),var(--card);border:1px solid var(--line);border-radius:10px;padding:1.1rem;transition:transform .25s}.grid>div:hover{transform:translateY(-5px)}
+.wait{opacity:0;transform:translateY(2rem)}.reveal{transition:opacity .7s,transform .7s}
+#bar{position:fixed;top:env(safe-area-inset-top,0);left:0;height:4px;width:0;background:var(--go);z-index:9}
+.lead{max-width:34rem;font-size:1.25rem;color:var(--mute)}
+.lane{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:2rem 0 1rem}
+.stage{border:2px solid var(--line);border-radius:6px;padding:.8rem;text-align:center;font-weight:600;transition:.3s}
+.stage.on{background:var(--go);border-color:var(--go);color:#14213d}
+button,.btn{font:600 1rem "Source Sans 3",system-ui,sans-serif;background:var(--acc);color:var(--on);border:2px solid var(--acc);border-radius:6px;padding:.65rem 1.1rem;cursor:pointer;text-decoration:none;display:inline-block}
+.alt{background:none;color:var(--acc)}:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+ul{padding-left:1.1rem;margin:.4rem 0}
+label{display:block;font-weight:600;margin-top:.8rem}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.6rem}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+#preview{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.2rem}#out{white-space:pre-wrap;overflow-wrap:anywhere}
+[hidden]{display:none!important}footer{padding-block:2rem;color:var(--mute)}
+
+h1,h2{letter-spacing:-.03em}h2{font-size:clamp(2.2rem,7vw,3.8rem)}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:8;background:var(--bg);max-width:none;justify-content:center}
+header{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem max(1.25rem,calc(50% - 25rem));background:radial-gradient(circle at 70% 30%,#25307a,#070b1f 65%);color:#fff;overflow:hidden;isolation:isolate}
+header h1{font-size:clamp(3.6rem,15vw,9rem);line-height:.9;text-shadow:0 4px 40px #000}
+header .lead{color:#cdd7ff}header button{align-self:start;background:var(--go);border-color:var(--go);color:#14213d}
+#gl{position:absolute;inset:0;z-index:-1}.stage{border-color:#ffffff55;background:#070b1f99;backdrop-filter:blur(6px)}
+.tape{overflow:hidden;background:var(--go);color:#14213d;font:700 1.5rem "Bricolage Grotesque",sans-serif;padding:.7rem 0;white-space:nowrap;transform:rotate(-1.5deg) scale(1.03)}
+.tape div{display:inline-block;animation:run 22s linear infinite}.tape span{padding:0 1.2rem}@keyframes run{to{transform:translateX(-50%)}}
+section{border:0;padding:4.5rem 0}
+.grid>div{transform-style:preserve-3d;border-top:4px solid var(--acc);border-radius:16px}
+#contact{background:var(--card);padding:2rem;border:1px solid var(--line);border-radius:20px;margin-bottom:2rem}
+#contact input,#contact textarea,#preview{background:var(--bg)}
+button,.btn{border-radius:99px;transition:transform .2s}button:hover,.btn:hover{transform:scale(1.05)}
+
+:root,:root[data-theme],:root:not([data-theme=light]){--bg:#050607;--card:#0b0d10;--ink:#f2f1ec;--mute:#788496;--line:#1e232b;--acc:#e6d3a8;--on:#050607;--go:#e6d3a8;color-scheme:dark}
+body{font-family:Geist,system-ui,sans-serif;font-size:16px}button,.btn{font-family:Geist,system-ui,sans-serif}
+h1,h2,header h1{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.035em;text-shadow:none}
+header h1{font-size:clamp(44px,10vw,108px);line-height:1}h1 em{color:var(--acc)}
+header{justify-content:flex-start;align-items:center;text-align:center;padding-top:9vh;min-height:92vh;background:radial-gradient(60% 45% at 25% 80%,#e6d3a812,transparent),radial-gradient(60% 50% at 80% 70%,#7884961a,transparent),#050607}
+header .lead{color:var(--mute)}header button{align-self:center}header .lane{width:100%;max-width:30rem}
+#gl{-webkit-mask-image:linear-gradient(transparent 20%,#000 50%);mask-image:linear-gradient(transparent 20%,#000 50%);pointer-events:none}
+.stage{border-width:1px;border-color:var(--line)}.grid>div{border-top-width:1px;border-radius:4px;background:var(--card)}
+.read{position:absolute;top:47%;font:12px ui-monospace,monospace;color:var(--mute)}
+@media(max-width:819px){nav,.read{display:none}header{min-height:720px}}
+footer a{margin-right:1.5rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><a href="#sap">SAP Basis</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#contact">Message me</a></nav>
+<header>
+<div id="gl" aria-hidden="true"></div>
+<h1>Anurag <em>Aanand</em></h1>
+<p class="lead">BCA student | SAP Basis | Java,C,C++ Aspring Application Deployment. </p>
+<span class="read" style="left:1.25rem"></span><span class="read" style="right:1.25rem"></span>
+</header>
+<main>
+
+<section id="about"><h2>About me</h2>
+<p>
+BCA first-year student at Galgotias University with hands-on experience in SAP Basis Administration, including system monitoring, user administration and transport management. Knowledge of Java, C, C++, application development, Design and Analysis of Algorithms (DAA), operating systems and system administration, along with Git Bash and GitHub. A sincere, quick learner seeking an internship in SAP Basis or software development.</p></section>
+<section id="sap"><h2>SAP Basis</h2>
+<p>Hands-on experience to system monitoring, user administration and transport management.</p></section>
+<section id="skills"><h2>Skills</h2>
+<div class="grid">
+<div><h3>SAP and databases</h3><p><strong>ECC 6.0, S/4HANA, HANA, MySQL (basic)</strong></p><p>The SAP platforms and databases I know.</p></div>
+<div><h3>Web and programming</h3><p><strong>HTML, CSS, JavaScript, responsive design, C, C++, Java (basic)</strong></p><p>Web pages that adapt to phone and desktop screens, with a foundation in programming.</p></div>
+<div><h3>Tools & Technologies</h3><p><strong> Github, Gitbash, Windows Server 2012, Windows, MS Office, MS Excle, PowerPoint,  VS Code,</strong></p><p>I use these tools for version control, code development documentation, data management, and everyday technical tasks. </p></div>
+<div><h3>Operating System</h3><p><strong>SUSE Linux, Ubuntu, MobaXtrem  </strong></p><p> Familiar with Operation system management, command-line operations, and basic system administration.
+</p></div> </div></section>
+
+<section id="learning"><h2>Learning</h2>
+<p>Pursuing a Bachelor of Computer Applications (BCA).</p>
+<ul><li><a href="https://www.udemy.com/course/sap-basis-administrator/" target="_blank" rel="noopener">SAP Basis Administration, Udemy</a></li><li>HTML, CSS and JavaScript, self-study and online course</li></ul>
+<p>Looking for a role in web development, SAP Basis or IT. <br> I speak English and Hindi.</p></section>
+<section id="contact"><h2>Message me</h2>
+<div id="edit">
+<label for="n">Your name</label><input id="n" autocomplete="name">
+<label for="m">Message</label><textarea id="m" rows="5"></textarea>
+<p id="err" role="alert"></p>
+<div class="row"><button id="review">Preview message</button></div>
+</div>
+<div id="preview" hidden>
+<p id="out"></p>
+<div class="row"><button class="alt" id="back">Edit message</button><a class="btn" id="send">Open in email app</a><button class="alt" id="copy">Copy message</button></div>
+<p id="note" role="status">If your email app doesn’t open, copy the message and send it to anuragaanand70@gmail.com.</p>
+</div></section>
+</main>
+<footer><a href="mailto:anuragaanand70@gmail.com">anuragaanand70@gmail.com</a><a </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+try{const d=JSON.parse(localStorage.getItem('draft'));if(d){$('n').value=d.n;$('m').value=d.m}}catch(e){}
+$('edit').oninput=()=>{try{localStorage.setItem('draft',JSON.stringify({n:$('n').value,m:$('m').value}))}catch(e){}};
+function show(p){$('preview').hidden=!p;$('edit').hidden=p}
+$('back').onclick=()=>{show(false);$('m').focus()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('note').textContent='Message copied. Send it to anuragaanand70@gmail.com.'}catch(e){$('note').textContent='Copying is blocked here. Select the text above and copy it.'}};
+$('review').onclick=()=>{const n=$('n').value.trim(),m=$('m').value.trim();
+if(!n||!m){$('err').textContent='Add your name and a message to continue.';return}
+$('err').textContent='';const t=m+'\n\nFrom '+n;$('out').textContent=t;
+$('send').href='mailto:anuragaanand70@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(t);show(true)};
+$('send').target='_blank';
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,h=document.querySelector('h1');
+addEventListener('scroll',()=>{const d=document.documentElement;$('bar').style.width=100*scrollY/(d.scrollHeight-innerHeight||1)+'%'},{passive:true});
+document.querySelectorAll('.grid>div').forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+if(!still){
+if(window.IntersectionObserver){const io=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}}));
+document.querySelectorAll('section').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('reveal','wait');io.observe(e)}})}
+document.querySelectorAll('.grid>div').forEach(c=>{c.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=c.getBoundingClientRect();c.style.transform=`perspective(600px) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg)`});c.onpointerleave=()=>c.style.transform=''});
+}
+try{
+const box=$('gl'),R=new THREE.WebGLRenderer({alpha:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(60,1,.1,1000),dpr=Math.min(devicePixelRatio,1.5);
+C.position.set(0,5,30);R.setPixelRatio(dpr);box.appendChild(R.domElement);
+const v=[];for(let k=0;k<15000;k++){const t=Math.random()*Math.PI*2,f=Math.acos(Math.random()*.8+.2);v.push(25*Math.sin(f)*Math.cos(t),25*Math.cos(f)-20,25*Math.sin(f)*Math.sin(t))}
+const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));
+const cloud=new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:.16/dpr,transparent:true,opacity:.4,blending:THREE.AdditiveBlending,depthWrite:false}));S.add(cloud);
+let seen=true,last=0;
+const draw=()=>R.render(S,C);
+const tick=t=>{const k=last?Math.min((t-last)*.06,3):1;last=t;cloud.rotation.y+=.0008*k;cloud.rotation.z+=.0002*k;draw()};
+const sync=()=>{last=0;R.setAnimationLoop(seen&&!document.hidden&&!still?tick:null);draw()};
+const size=()=>{R.setSize(box.clientWidth,box.clientHeight);C.aspect=box.clientWidth/box.clientHeight;C.updateProjectionMatrix();draw()};
+size();addEventListener('resize',size);document.addEventListener('visibilitychange',sync);
+if(window.IntersectionObserver)new IntersectionObserver(e=>{seen=e[0].isIntersecting;sync()}).observe(box);
+sync();
+}catch(e){}
+</script>
+</body>
+</html>
